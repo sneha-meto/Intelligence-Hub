@@ -1,0 +1,1 @@
+Pinned to FastAPI version 0.168.0, released on DATE. All docs, code and issues are taken from this version.

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic-settings
+qdrant-client
+sentence-transformers
+httpx
+anthropic
+
+[dev]
+pytest
+ruff
