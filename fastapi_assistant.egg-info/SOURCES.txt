@@ -1,3 +1,4 @@
+README.md
 pyproject.toml
 fastapi_assistant.egg-info/PKG-INFO
 fastapi_assistant.egg-info/SOURCES.txt
@@ -5,7 +6,14 @@ fastapi_assistant.egg-info/dependency_links.txt
 fastapi_assistant.egg-info/requires.txt
 fastapi_assistant.egg-info/top_level.txt
 src/__init__.py
+src/config.py
 src/api/__init__.py
 src/generation/__init__.py
 src/ingest/__init__.py
+src/ingest/chunk.py
+src/ingest/embedding.py
+src/ingest/fetch_discussions.py
+src/ingest/index.py
+src/ingest/split_holdout.py
 src/retrieval/__init__.py
+src/retrieval/search.py
